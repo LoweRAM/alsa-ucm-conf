@@ -1,0 +1,4 @@
+Version: 5
+Source: https://www.alsa-project.org/files/pub/lib/
+Matching-Pattern: @PACKAGE@@ANY_VERSION@@ARCHIVE_EXT@
+Pgp-Sig-Url-Mangle: s%$%.sig%
